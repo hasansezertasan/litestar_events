@@ -84,7 +84,7 @@ optionals = [
   "litestar_events[confluent,kafka,mqtt,nats,postgres,pubsub,rabbit,redis,sqs,zmq]",
 ]
 style = [
-  "basedpyright==1.40.2",
+  "basedpyright==1.40.3",
   "detect-secrets==1.5.0",
   "editorconfig-checker==3.8.0",
   "import-linter==2.15",
